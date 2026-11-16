@@ -11,4 +11,4 @@
 3. **Dataset 3:** This dataset contains The City of Pittsburgh's neighborhood snapshops from the years 2009-2010: https://data.wprdc.org/dataset/neighborhoods-with-snap-data
 
 # Overall Repository Description:
-This repository uses public data from the Western Pennsylvania Regional Data Center (WPRDC) to find the "best" neighborhood in Pittsburgh by ranking each neighborhood on housing affordability and condition, maintenance complaints, and crime, then combining those rankings into one overall score.
+This repository uses public data from the Western Pennsylvania Regional Data Center (WPRDC) to find the "best" neighborhood in Pittsburgh by ranking each neighborhood on housing affordability and condition, maintenance complaints, and crime. These rankings are then combined into one overall score.
