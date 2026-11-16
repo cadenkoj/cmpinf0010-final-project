@@ -8,7 +8,6 @@
 # Dataset Links / Descriptions:
 1. **Dataset 1:** This dataset contains the monthly crime rates for each Pittsburgh neighbhorhood from the years 2024-2026: https://data.wprdc.org/dataset/monthly-criminal-activity-dashboard/resource/bd41992a-987a-4cca-8798-fbe1cd946b07
 2. **Dataset 2:** This dataset contains the 311 requests for each Pittsburgh neighborhood from February 2025 to November 2026: https://data.wprdc.org/dataset/pittsburgh-311-data
-   - CMPINF0010_Pittsburgh_Complaints.csv contains each neighborhood's total 311 requests and its maintenance requests, counted from this dataset using WPRDC's SQL tool.
 3. **Dataset 3:** This dataset contains The City of Pittsburgh's neighborhood snapshops from the years 2009-2010: https://data.wprdc.org/dataset/neighborhoods-with-snap-data
 
 # Overall Repository Description:
