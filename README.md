@@ -2,7 +2,7 @@
 
 # Team Members:
 1. Pragnya Eranki - erankipragnya@gmail.com
-2. Caden caden.koj@gmail.com
+2. Caden Daugherty caden.koj@gmail.com
 3. Cuba McLean - cubamclean@gmail.com
 
 # Dataset Links / Descriptions:
